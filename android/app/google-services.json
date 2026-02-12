@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "684311908952",
+    "project_id": "maatricare-ffb28",
+    "storage_bucket": "maatricare-ffb28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684311908952:android:617c754dfff265bcc5b02d",
+        "android_client_info": {
+          "package_name": "com.example.maatricare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtASFZbWRrN-a1sfpbsWeXT4yN9q-CZwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
